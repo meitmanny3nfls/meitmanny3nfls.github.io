@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给躁郁alpha当_都市奇幻小说创作者_互动阅读与角色关系解析</title>
+<meta name="description" content="给躁郁alpha当——记录都市奇幻原创故事《给躁郁alpha当》的角色设定、章节更新与互动阅读体验，提供人物关系解析与读者评论。">
+<meta name="keywords" content="给躁郁alpha当,都市奇幻小说,角色设定,互动阅读,人物关系解析">
+<meta name="author" content="给躁郁alpha当">
+<meta property="og:title" content="给躁郁alpha当_都市奇幻小说创作者_互动阅读与角色关系解析">
+<meta property="og:description" content="给躁郁alpha当——记录都市奇幻原创故事《给躁郁alpha当》的角色设定、章节更新与互动阅读体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f3a8f;
+  --brand-2:#4a5fd0;
+  --accent:#c96a3b;
+  --accent-soft:#f6e3d6;
+  --ink:#1b2140;
+  --ink-2:#3c4468;
+  --muted:#646b8c;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe3f0;
+  --ok:#2f7d5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,33,64,.08);
+  --shadow-lg:0 18px 50px rgba(27,33,64,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.1vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.18rem);
+  letter-spacing:.5px;color:var(--brand);
+}
+.logo-mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,58,143,.35);
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#eaeefb;color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);background:#eaeefb;font-weight:700}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:11px;
+  width:44px;height:42px;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eef1fb 0%,#e7ebfa 40%,#f8ede4 100%);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  background:radial-gradient(circle at 30% 30%,rgba(201,106,59,.20),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3.2rem);
+  align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  letter-spacing:.4px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  line-height:1.28;margin:.85rem 0 .7rem;
+  letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(201,106,59,.28) 0)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,1.35vw,1.08rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,58,143,.28)}
+.btn-primary:hover{background:#26307a;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;color:var(--muted);font-size:.86rem}
+.hero-meta strong{display:block;color:var(--ink);font-size:1.35rem;line-height:1.2}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.7);transform:rotate(1.2deg);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:62em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:1.6px;text-transform:uppercase;
+}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.15rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2f2}
+.card h3{font-size:1.08rem;margin:.1rem 0 .5rem}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#eaeefb;border-radius:999px;padding:.15rem .62rem;margin-bottom:.7rem;
+}
+.icon-box{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#eaeefb,#f7e6da);color:var(--brand);
+  font-size:1.1rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* ===== Split feature ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split ul{padding-left:0;list-style:none;margin:1.2rem 0 0}
+.split li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem;
+}
+.split li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+}
+
+/* ===== Chapters ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font:inherit;font-size:.94rem;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(74,95,208,.14)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1.15rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.chapter-card{display:flex;flex-direction:column;gap:.5rem}
+.chapter-card .meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;color:var(--muted)}
+.chapter-card h3{font-size:1.05rem;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:10px;padding:.34rem .75rem;font-size:.82rem;color:var(--ink-2);
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f7f9ff}
+.act.liked{background:#fdeee6;border-color:var(--accent);color:var(--accent);font-weight:700}
+.act.saved{background:#eaf7f0;border-color:var(--ok);color:var(--ok);font-weight:700}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.92rem;
+}
+
+/* ===== People ===== */
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.person-body{padding:1.1rem 1.2rem 1.3rem}
+.person-body h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.person-body p{color:var(--muted);font-size:.9rem;margin:0 0 .6rem}
+.person-body .more{
+  border:none;background:#eaeefb;color:var(--brand);border-radius:9px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;
+}
+.person-body .more:hover{background:var(--brand);color:#fff}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;font-size:.98rem;color:var(--ink);
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .plus{
+  flex:none;width:26px;height:26px;border-radius:8px;background:#eaeefb;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;transition:.25s;
+}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;
+}
+.faq-a p{margin:.2rem 0 1.05rem;color:var(--ink-2);font-size:.92rem}
+
+/* ===== Timeline ===== */
+.timeline{display:grid;gap:1rem;border-left:2px solid var(--line);padding-left:1.4rem;margin-left:.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.83rem;top:.55em;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1rem;margin:.1rem 0 .3rem}
+.tl-item time{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.4px}
+.tl-item p{color:var(--muted);font-size:.9rem;margin:.25rem 0 0}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(140deg,var(--brand),#37439c 55%,#5a4a9e);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.cta p{color:rgba(255,255,255,.86);margin:0;font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.92rem;
+}
+.cta input::placeholder{color:rgba(255,255,255,.65)}
+.cta input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{background:#f2f4ff}
+.form-msg{margin-top:.7rem;font-size:.85rem;color:#ffe6d5;min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#151a33;color:#c8cde6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;color:#9aa2c6;margin:0 0 .5rem}
+.site-footer a{color:#c8cde6;font-size:.88rem;display:block;padding:.22rem 0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8d94b5;
+}
+.e-qr{display:flex;gap:.6rem;align-items:center;margin-top:.8rem}
+.e-qr span{width:64px;height:64px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:.7rem;text-align:center;color:#9aa2c6}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  color:var(--brand);font-size:1.05rem;font-weight:800;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:50;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2140;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(21,26,51,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:90;backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(520px,100%);
+  box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:.1rem 0 .6rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin:.45rem 0}
+.modal-close{
+  position:absolute;right:.9rem;top:.8rem;border:none;background:#eef1fb;color:var(--brand);
+  width:34px;height:34px;border-radius:10px;font-size:1.05rem;font-weight:800;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid.g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:560px;transform:none}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.6rem clamp(1rem,4vw,1.4rem) 1rem;
+    box-shadow:0 14px 26px rgba(27,33,64,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem;font-size:.95rem}
+  .header-inner{padding:.55rem 0;position:relative}
+  .grid.g-3,.grid.g-2,.grid.g-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-meta{gap:1rem}
+  .timeline{padding-left:1.1rem;margin-left:.2rem}
+  .tl-item::before{left:-1.53rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="给躁郁alpha当 首页">
+      <span class="logo-mark">A</span>
+      <span>给躁郁alpha当</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" aria-current="true">作品简介</a>
+      <a href="#world">世界观设定</a>
+      <a href="#chapters">章节更新</a>
+      <a href="#people">人物关系</a>
+      <a href="#timeline">创作时间线</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入共读</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>都市奇幻 · 原创连载 · 2026 冬季更新</span>
+        <h1>给躁郁alpha当：一部关于<em>情绪风暴与秩序重建</em>的都市奇幻故事</h1>
+        <p class="lead">
+          “给躁郁alpha当”是一部以情绪失衡为故事引擎的都市奇幻连载。主角在躁期与郁期之间反复摆荡的 alpha 身份，让每一次关系推进都带着不可预期的张力。这里收录作品完整的角色设定、章节更新记录、人物关系解析，以及读者共同参与的故事走向讨论。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">浏览最新章节 →</a>
+          <a class="btn btn-ghost" href="#people">查看人物关系</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>38</strong>已发布章节</div>
+          <div><strong>6</strong>核心角色档案</div>
+          <div><strong>4.9</strong>读者综合评分</div>
+          <div><strong>每周四</strong>固定更新日</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="给躁郁alpha当故事中的城市夜景与雾中高楼，象征情绪起伏的城市背景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section id="intro" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About the story</span>
+        <h2>给躁郁alpha当，为何值得一读</h2>
+        <p>它不把情绪问题当作猎奇标签，而是当成推动人物选择、关系变化与城市冒险的核心动力。故事中的每一个转折，都建立在对角色真实处境的观察之上。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon-box">01</div>
+          <span class="tag">情绪叙事</span>
+          <h3>躁期与郁期的双重视角</h3>
+          <p>叙事在两种截然不同的精神状态之间切换：躁期的主角行动力惊人、判断锐利，却也容易过度承诺；郁期则缓慢、低耗能，却往往看得更清楚。读者能清晰感到节奏本身也在随情绪起伏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">02</div>
+          <span class="tag">关系张力</span>
+          <h3>alpha 身份之外的脆弱</h3>
+          <p>在《给躁郁alpha当》里，强大的信息素与支配力并不是万能的通行证。主角越是试图靠意志压住波动，越容易在关键场合露出破绽，也正因此形成了人物之间真正有分量的信任考验。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">03</div>
+          <span class="tag">都市底色</span>
+          <h3>熟悉的街景与陌生的规则</h3>
+          <p>故事发生在临海的现代都市，地铁末班车、便利店夜灯、写字楼楼层，都成为信息素冲突的现场。日常细节越真实，超常设定就越有说服力。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">04</div>
+          <span class="tag">连载节奏</span>
+          <h3>每章一个可独立回味的切口</h3>
+          <p>更新采用单章独立推进与主线暗合的方式，随手点开一章也能读得顺畅，而为一路追更的读者则准备了跨章节的伏笔回收。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">05</div>
+          <span class="tag">互动共读</span>
+          <h3>读者意见进入剧情讨论</h3>
+          <p>每一章末都会保留一个开放问题，读者的排序投票与留言会汇入作者的创作笔记，形成“连载—反馈—修订”的闭环，让阅读不只是接收，也带着参与感。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">06</div>
+          <span class="tag">阅读友好</span>
+          <h3>标题化结构与清晰信息</h3>
+          <p>章节列表提供标签筛选与关键词搜索，人物关系页给出明确的关系图与出场分布，新读者不必从头补完，也能迅速定位自己关心的线索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="给躁郁alpha当世界观中的海港城市清晨，玻璃幕墙与雾气交错" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker">World setting</span>
+        <h2>世界观：一座会记住情绪的城市</h2>
+        <p>
+          《给躁郁alpha当》设定在一座临海都市。城市的地下有一套被称为“稳定网”的调节系统，它记录着居民信息素的日常波动，并在异常时发出预警。对多数人来说它只是背景音，但对主角而言，这套系统既是保护，也是监视。
+        </p>
+        <ul>
+          <li><strong>潮汐调节：</strong>城市的稳定网在清晨与夜间各完成一次校准，情绪剧烈波动者会在这一时段被标记，因此主角的深夜行动总带着额外风险。</li>
+          <li><strong>街区差异：</strong>老城区的稳定网修得不够密，规则执行松散，也更允许不同人群自由往来；新区则秩序井然，却对情绪异常的容忍度极低。</li>
+          <li><strong>关系契约：</strong>重要的关系需要在稳定网中登记，登记后双方可以共享一部分情绪预警，这是《给躁郁alpha当》里人与人之间最沉重也最柔软的设定。</li>
+          <li><strong>失衡代价：</strong>若长时间不做情绪校准，信息素会产生连锁外溢，影响周围人群，因此主角必须在自由与责任之间反复权衡。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节 -->
+  <section id="chapters" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Chapters</span>
+        <h2>章节更新与互动阅读</h2>
+        <p>按标签筛选，或用关键词搜索章节标题。《给躁郁alpha当》目前共更新 38 章，以下为近期收录的精选章目，支持点赞与收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="chapterSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索章节</label>
+          <input type="search" id="chapterSearch" placeholder="搜索章节标题、关键词，如“潮汐”“契约”" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="章节标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="躁期" aria-pressed="false">躁期</button>
+          <button class="chip" data-filter="郁期" aria-pressed="false">郁期</button>
+          <button class="chip" data-filter="关系" aria-pressed="false">关系</button>
+          <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        </div>
+      </div>
+
+      <div class="grid g-3" id="chapterGrid">
+        <article class="card chapter-card" data-tags="躁期 城市">
+          <div class="meta"><span>第 38 章</span><span>2026-12-01</span><span class="tag" style="margin:0">躁期 · 城市</span></div>
+          <h3>凌晨四点的校准站</h3>
+          <p>主角在城市最安静的时段闯入一处校准站，试图自行读取稳定网记录。他在强光下异常清醒，判断力精准到可怕，却也第一次意识到有人在跟着他的节奏走。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="郁期 关系">
+          <div class="meta"><span>第 37 章</span><span>2026-11-27</span><span class="tag" style="margin:0">郁期 · 关系</span></div>
+          <h3>三天没回的消息</h3>
+          <p>郁期的低耗能让整个城市显得遥远。主角删了又写、写了又删，最后只发出一句“还好”。对面却回复了一段很长的话，读起来像是在等这三天。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="城市 关系">
+          <div class="meta"><span>第 36 章</span><span>2026-11-24</span><span class="tag" style="margin:0">城市 · 关系</span></div>
+          <h3>旧街区的夜市规则</h3>
+          <p>在老城区，情绪外溢并不算大事。主角在这里第一次被允许放松，也在同一场夜市里看见另一条关系契约的代价。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">154</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="躁期 关系">
+          <div class="meta"><span>第 35 章</span><span>2026-11-20</span><span class="tag" style="margin:0">躁期 · 关系</span></div>
+          <h3>承诺得太快的晚上</h3>
+          <p>躁期让主角说出许多平日不敢说的话，也让他做出了一个两周后才需要兑现的承诺。所有人都在等他撑住，包括他自己。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">112</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="郁期 城市">
+          <div class="meta"><span>第 34 章</span><span>2026-11-17</span><span class="tag" style="margin:0">郁期 · 城市</span></div>
+          <h3>雨天的慢速地铁</h3>
+          <p>一场持续两天的雨把城市节奏拖慢。主角在末班车上遇到一个同样不说话的人，两人共同度过了一段没有对话的通勤。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">87</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="关系 城市">
+          <div class="meta"><span>第 33 章</span><span>2026-11-13</span><span class="tag" style="margin:0">关系 · 城市</span></div>
+          <h3>信息素登记处的窗口</h3>
+          <p>在登记处排队的四十分钟里，主角重新计算了自己能承受的代价：如果共享情绪预警，关系会变得更稳固，信任也就不再只靠感觉。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">141</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="躁期">
+          <div class="meta"><span>第 32 章</span><span>2026-11-10</span><span class="tag" style="margin:0">躁期</span></div>
+          <h3>三十六小时的会议</h3>
+          <p>主角以极高效率处理了一场危机，所有人都松了口气，只有他知道自己已经三十六小时没有真正休息。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">103</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="郁期">
+          <div class="meta"><span>第 31 章</span><span>2026-11-06</span><span class="tag" style="margin:0">郁期</span></div>
+          <h3>把窗帘拉上的一天</h3>
+          <p>一个什么都不想做的白天，主角把窗帘拉到最后一格缝隙。可就在这一天，他读完了书架上一直没翻开的那本书。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">78</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="城市">
+          <div class="meta"><span>第 30 章</span><span>2026-11-03</span><span class="tag" style="margin:0">城市</span></div>
+          <h3>海边的第一次校准失败</h3>
+          <p>原本应该平稳完成的海边校准意外失手，稳定网发出短促的淡蓝色警报。这一夜之后，主角的行踪开始被记录得越来越细。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">119</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" hidden>没有匹配的章节。试着换一个关键词，或点击“全部”重新查看完整目录。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Characters</span>
+        <h2>给躁郁alpha当 人物关系档案</h2>
+        <p>六位核心角色构成故事的支点。点击“查看档案”，可以了解他们的定位、与主角的关系线以及出场章节分布。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当主角形象：站在城市天桥上的人物剪影" loading="lazy">
+          <div class="person-body">
+            <h3>主角 · 沉砚</h3>
+            <p>alpha，情绪波幅极大。躁期主导力惊人，郁期极度节省能量。他不愿被稳定网定义，却又必须依赖它。</p>
+            <button class="more" type="button" data-person="shenyan">查看档案</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当角色许行形象：便利店灯光下的侧脸" loading="lazy">
+          <div class="person-body">
+            <h3>关系契约方 · 许行</h3>
+            <p>情绪稳定得近乎冷淡的人，负责在主角失衡时给出准确反馈。他从不替主角做决定，只提供事实。</p>
+            <button class="more" type="button" data-person="xuxing">查看档案</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当角色乔晚形象：午后窗边的人物剪影" loading="lazy">
+          <div class="person-body">
+            <h3>旧城联络人 · 乔晚</h3>
+            <p>老城区夜市的管理者，掌握大量未登记关系的信息。她时常在规则的边缘提供帮助，也同样斤斤计较。</p>
+            <button class="more" type="button" data-person="qiaowan">查看档案</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当角色韩其形象：办公室玻璃前的剪影" loading="lazy">
+          <div class="person-body">
+            <h3>稳定网工程师 · 韩其</h3>
+            <p>负责新区校准系统的技术负责人。他对系统保持理性信任，却对系统之外的个体生活抱有复杂态度。</p>
+            <button class="more" type="button" data-person="hanqi">查看档案</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当角色岑雨形象：雨天车窗上的人物倒影" loading="lazy">
+          <div class="person-body">
+            <h3>同路人 · 岑雨</h3>
+            <p>与主角同样在情绪波动中生活的人。她更早学会与波动相处，也因此能在关键处说出主角听不进的话。</p>
+            <button class="more" type="button" data-person="cenyu">查看档案</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" width="700" height="525" alt="给躁郁alpha当角色白叙形象：夜间街道上的人物特写" loading="lazy">
+          <div class="person-body">
+            <h3>监测员 · 白叙</h3>
+            <p>负责记录异常波动数据。她的工作与主角的生活天然对立，却在一次次数据比对里产生了自己的疑问。</p>
+            <button class="more" type="button" data-person="baixu">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>《给躁郁alpha当》创作与更新时间线</h2>
+        <p>从最初的设定手稿到本轮冬季更新，故事的关键节点都记录在这里，方便新读者了解作品的成长过程。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>第 38 章上线，进入“校准站”篇</h3>
+          <p>新篇章围绕稳定网的核心设备展开，主角的行动方式从被动应对转为主动查证，也带来一批新的读者讨论话题。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-17">2026 年 11 月 17 日</time>
+          <h3>人物关系档案正式公开</h3>
+          <p>六位核心角色的定位与关系线首次以公开档案形式呈现，读者可以对照章节回看每一次关系变化发生的具体位置。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>“潮汐篇”收官</h3>
+          <p>这一篇集中处理躁期与郁期的对照叙事，也是目前读者回看率最高的一组章节。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <h3>互动共读机制启用</h3>
+          <p>章节末尾开放问题开始汇总读者反馈，故事后续的支线取舍由此引入更多外部视角。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-07-20">2026 年 7 月 20 日</time>
+          <h3>首章发布</h3>
+          <p>《给躁郁alpha当》第一章上线，确立以城市与情绪双线推进的基本结构。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于《给躁郁alpha当》的常见问题</h2>
+        <p>以下问题来自读者留言中出现频率最高的几项，整理如下，点击即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">《给躁郁alpha当》适合从哪一章开始读？<span class="plus">+</span></button>
+          <div class="faq-a"><p>新读者可以从第 30 章《海边的第一次校准失败》进入，这一章既是当前主线的起点，也相对完整地交代了稳定网、校准与登记三件事，阅读门槛较低。读过之后如对人物关系感兴趣，再回到人物档案逐条对照即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">故事中的情绪设定是真实医学描述吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>《给躁郁alpha当》是都市奇幻虚构作品，其中的情绪波动、信息素与稳定网都是为叙事服务的设定，不等同于任何现实中的医学诊断或治疗建议。作品在写作过程中参考了一些关于情绪节律的公开观察，但所有人物与事件均为虚构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">更新频率是怎样的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>固定更新日为每周四，遇到较长篇章时会临时追加一次周末更新。每章篇幅控制在可一次性读完的长度，方便通勤或睡前阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">读者的留言会影响后续剧情吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>会。每章末尾的开放问题主要用于收集读者对关系走向与节奏的判断，作者会在创作笔记中汇总这些反馈，并在支线的取舍上参考，但主线结构与人物底色不会因为投票结果而改变。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以转载或引用作品中的段落吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>短篇书评与讨论中的合理引用不受限制，标注作品名即可。如需整章转载或用于作品集展示，请通过页面底部的联系渠道说明用途，我们会逐条回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#ffd7bd">Join the read</span>
+          <h2>加入《给躁郁alpha当》共读计划</h2>
+          <p>留下邮箱，每周四更新后你会收到一封简短通知，包含本章简介、读者投票入口与下一章预告。我们不会转发你的邮箱，也可以随时退订。</p>
+        </div>
+        <div>
+          <form id="joinForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="emailInput" name="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>给躁郁alpha当</h3>
+        <p>一部以情绪波动为叙事引擎的都市奇幻连载。在高楼与地铁之间，重新讨论信任、秩序与失控的边界。</p>
+        <div class="e-qr">
+          <span>章节<br>目录</span>
+          <span>人物<br>档案</span>
+        </div>
+      </div>
+      <div>
+        <h3>阅读入口</h3>
+        <a href="#intro">作品简介</a>
+        <a href="#world">世界观设定</a>
+        <a href="#chapters">章节更新</a>
+        <a href="#people">人物关系档案</a>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <a href="#timeline">创作时间线</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">共读计划</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#join">读者来信说明</a>
+        <a href="#faq">引用与转载须知</a>
+        <a href="#chapters">章节纠错入口</a>
+        <a href="#people">角色补充建议</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 给躁郁alpha当 · 都市奇幻原创连载</span>
+      <span>最近更新：2026-12-03 · 第 38 章</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="personModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭档案">×</button>
+    <h3 id="modalTitle">角色档案</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 章节搜索 + 标签筛选 ---- */
+  var grid = document.getElementById('chapterGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.chapter-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('chapterSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchText = !q || text.indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---- 点赞 / 收藏 ---- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.contains('liked');
+      if(liked){
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = Math.max(0, n - 1);
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        showToast('已为这一章点赞');
+      }
+    }else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* ---- 人物档案弹窗 ---- */
+  var personData = {
+    shenyan:{
+      name:'沉砚 · 主角',
+      role:'alpha / 情绪波幅极大',
+      desc:'在躁期，他的行动力与判断力都处在高位，能在极短时间内完成别人数天的工作；但承诺也随之变多。在郁期，他几乎不发声，却常常在这一阶段理清关系中最真实的质地。他的成长线，是学会提前预警自己的状态，而不是事后补救。',
+      chapters:'主要出场：第 30、32、35、37、38 章'
+    },
+    xuxing:{
+      name:'许行 · 关系契约方',
+      role:'稳定型个体 / 情绪反馈者',
+      desc:'他很少表达情绪，却能在最关键的时刻给出准确、不讨好的反馈。与主角登记关系契约后，他选择只提供事实，不做决定，因为他清楚替别人做决定只会延长对方的失衡周期。',
+      chapters:'主要出场：第 33、35、37 章'
+    },
+    qiaowan:{
+      name:'乔晚 · 旧城联络人',
+      role:'夜市管理者 / 信息中介',
+      desc:'她熟悉老城区里那些没有登记的往来关系，也熟悉每一次交易的分寸。她帮人，但要价明确；她护着旧街区的自由，也不介意规则的存在，只要规则不越过她的边界。',
+      chapters:'主要出场：第 36 章及后续旧城支线'
+    },
+    hanqi:{
+      name:'韩其 · 稳定网工程师',
+      role:'技术负责人 / 理性派',
+      desc:'他相信系统能减轻人的负担，也承认系统无法理解个体经验。当监测数据与真实生活出现偏差时，他比任何人都更早上火，因为他清楚误差意味着什么。',
+      chapters:'主要出场：第 38 章及校准站篇'
+    },
+    cenyu:{
+      name:'岑雨 · 同路人',
+      role:'长期波动者 / 经验分享者',
+      desc:'她比主角更早学会与波动共处：该休息时不硬撑，该发声时不体面。她说的很多话主角当场听不进，但会在几个章节之后突然想起来。',
+      chapters:'主要出场：第 34、37 章'
+    },
+    baixu:{
+      name:'白叙 · 监测员',
+      role:'异常波动记录者 / 规则执行一线',
+      desc:'她的工作是记录，不是评判。可当她反复看到同一个人在不同周期里被标记、被复核、被解释，她开始怀疑自己记录的意义到底是保护还是归档。',
+      chapters:'主要出场：第 30、33 章'
+    }
+  };
+
+  var modal = document.getElementById('personModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.more');
+    if(!btn) return;
+    var key = btn.getAttribute('data-person');
+    var d = personData[key];
+    if(!d) return;
+    modalTitle.textContent = d.name;
+    modalBody.innerHTML = '<p><strong>定位：</strong>' + d.role + '</p><p>' + d.desc + '</p><p><strong>' + d.chapters + '</strong></p>';
+    modal.classList.add('open');
+    modalClose.focus();
+  });
+
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---- FAQ 折叠 ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      if(open){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---- 订阅表单 ---- */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请填写一个有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一章更新时我们会通知你。';
+    joinForm.reset();
+    showToast('已加入共读计划');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮跟随滚动 ---- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + en.target.id; });
+          if(link) link.setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"给躁郁alpha当",
+  "alternateName":"给躁郁alpha当 原创连载",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"给躁郁alpha当——都市奇幻原创连载，记录角色设定、章节更新与互动阅读体验。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"给躁郁alpha当",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"给躁郁alpha当",
+  "inLanguage":"zh-CN",
+  "genre":"都市奇幻",
+  "description":"给躁郁alpha当是一部以情绪波动为叙事引擎的都市奇幻连载，围绕alpha身份、稳定网与关系契约展开。",
+  "author":{"@type":"Person","name":"给躁郁alpha当"},
+  "datePublished":"2026-07-20",
+  "dateModified":"2026-12-03"
+}
+</script>
+</body>
+</html>
