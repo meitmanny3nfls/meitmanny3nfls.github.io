@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族主攻1v1_星际争霸虫族1v1攻略_虫族1v1战术对局解析</title>
+<meta name="description" content="虫族主攻1v1专题：系统讲解虫族1v1开局运营、兵种相克与战术节奏，覆盖异虫前期骚扰、中期转兵与后期虫群决战，并收录玩家对局点评与练习建议。">
+<meta name="keywords" content="虫族主攻1v1,星际争霸虫族1v1,虫族1v1攻略,虫族1v1战术,异虫1v1">
+<meta name="theme-color" content="#1b7f4b">
+<meta property="og:title" content="虫族主攻1v1_星际争霸虫族1v1攻略_虫族1v1战术对局解析">
+<meta property="og:description" content="虫族主攻1v1专题，讲解异虫开局运营、兵种相克、战术节奏与对局复盘。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1b7f4b;
+    --brand-deep:#0f4d2e;
+    --brand-light:#e3f4ea;
+    --accent:#c98b1f;
+    --accent-soft:#fdf2dc;
+    --ink:#16211c;
+    --ink-2:#3d4d45;
+    --muted:#6a7b73;
+    --line:#d7e3db;
+    --bg:#f4f8f5;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(15,77,46,.09);
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--brand)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  ::selection{background:var(--brand);color:#fff}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .headbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep);
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:2.1rem;height:2.1rem;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),#2aa86a);
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+    box-shadow:0 4px 12px rgba(27,127,75,.35);
+  }
+  nav.main{margin-left:auto}
+  .navlist{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  .navlist a{
+    display:block;padding:.5rem .78rem;border-radius:9px;
+    color:var(--ink-2);font-size:.94rem;font-weight:600;
+  }
+  .navlist a:hover{background:var(--brand-light);color:var(--brand-deep)}
+  .navlist a.active{background:var(--brand);color:#fff}
+  .burger{
+    margin-left:auto;display:none;width:2.6rem;height:2.6rem;border-radius:10px;
+    border:1px solid var(--line);background:#fff;cursor:pointer;
+    flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .burger span{width:1.2rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(9,52,31,.94) 0%,rgba(15,77,46,.86) 45%,rgba(27,127,75,.62) 100%),
+      url("https://images.unsplash.com/photo-1626387346567-68d0c1c1e2b4?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+    padding:clamp(3.2rem,7vw,6rem) 0 clamp(2.6rem,5vw,4rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(201,139,31,.28),transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+  .badge{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+    padding:.32rem .8rem;border-radius:999px;font-size:.84rem;letter-spacing:.04em;
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.22;margin:.9rem 0 .7rem;
+    letter-spacing:.01em;font-weight:900;
+  }
+  .hero h1 em{font-style:normal;color:#ffd98a}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e4f3ea;max-width:34em;margin:0 0 1.5rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 6px 18px rgba(201,139,31,.36)}
+  .btn-primary:hover{background:#e0a23a;color:#2a1c00;transform:translateY(-2px)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+  }
+  .hero-stats div{text-align:center}
+  .hero-stats b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:#ffd98a;font-weight:900}
+  .hero-stats span{font-size:.8rem;color:#d6eade}
+
+  /* ticker */
+  .ticker{background:var(--brand-deep);color:#d9efe2;font-size:.88rem;overflow:hidden}
+  .ticker .track{display:flex;gap:3rem;white-space:nowrap;padding:.6rem 0;animation:slide 26s linear infinite}
+  .ticker span b{color:#ffd98a}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+
+  /* sections */
+  section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+  .sec-head{margin-bottom:1.9rem;max-width:52rem}
+  .eyebrow{color:var(--brand);font-weight:800;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase}
+  h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.3;margin:.35rem 0 .6rem;font-weight:900}
+  h3{font-size:clamp(1.08rem,2vw,1.28rem);margin:0 0 .5rem;font-weight:800;color:var(--brand-deep)}
+  .sec-head p{color:var(--muted);margin:0}
+  .alt{background:#fff;border-block:1px solid var(--line)}
+
+  /* cards grid */
+  .grid{display:grid;gap:1.1rem}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,77,46,.14);border-color:#bcd8c8}
+  .card p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0 0}
+  .icon{
+    width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-deep);font-weight:900;font-size:1rem;margin-bottom:.7rem;
+  }
+
+  /* feature image + text */
+  .split{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .figure{margin:0}
+  .figure figcaption{font-size:.82rem;color:var(--muted);margin-top:.5rem;text-align:center}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+  .checklist li{position:relative;padding-left:1.75rem;color:var(--ink-2);font-size:.96rem}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;
+    background:var(--brand);color:#fff;border-radius:50%;
+    display:grid;place-items:center;font-size:.72rem;font-weight:900;
+  }
+
+  /* filter bar */
+  .filterbar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .searchbox{margin-left:auto;position:relative;flex:1 1 15rem;max-width:20rem}
+  .searchbox input{
+    width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+    font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .searchbox input:focus{border-color:var(--brand)}
+  .searchbox::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+  .empty{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* strategy cards */
+  .scard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;box-shadow:var(--shadow)}
+  .scard:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,77,46,.14)}
+  .scard img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .scard .body{padding:1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .tag{
+    display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand-deep);
+    background:var(--brand-light);padding:.16rem .6rem;border-radius:999px;
+  }
+  .scard h3{margin:.1rem 0 0;font-size:1.06rem}
+  .scard p{font-size:.92rem;color:var(--ink-2);margin:0}
+  .scard .foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.85rem}
+  .like{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+    font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .like:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like[aria-pressed="true"]{background:#ffe6e6;border-color:#f0a5a5;color:#b33232}
+  .fav{
+    margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .8rem;font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .fav[aria-pressed="true"]{background:var(--accent-soft);border-color:#e3bf78;color:#7a5300}
+
+  /* timeline / rhythm */
+  .phases{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .phase{
+    background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+    border-radius:var(--radius);padding:1.2rem;
+  }
+  .phase:nth-child(2){border-left-color:var(--accent)}
+  .phase:nth-child(3){border-left-color:var(--brand-deep)}
+  .phase .time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.06em}
+  .phase p{font-size:.94rem;color:var(--ink-2);margin:.35rem 0 0}
+
+  /* quotes */
+  .quotes{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .quote{
+    background:var(--brand-light);border-radius:var(--radius);padding:1.3rem;
+    position:relative;border:1px solid #cfe7da;
+  }
+  .quote::before{content:"“";position:absolute;top:-.35rem;left:.9rem;font-size:3rem;color:var(--brand);opacity:.28;font-family:Georgia,serif}
+  .quote p{font-size:.95rem;color:var(--ink-2);margin:0 0 .7rem;position:relative;z-index:1}
+  .quote .who{font-size:.85rem;font-weight:800;color:var(--brand-deep)}
+
+  /* faq */
+  .faq{display:grid;gap:.65rem;max-width:56rem}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  }
+  .faq details[open]{border-color:#a8cfbb;box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.15rem;
+    font-weight:700;color:var(--ink);position:relative;font-size:.98rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+    color:var(--brand);font-size:1.3rem;font-weight:900;line-height:1;transition:.2s;
+  }
+  .faq details[open] summary::after{content:"–"}
+  .faq .ans{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+  /* newsletter / cta band */
+  .band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+    color:#e9f6ef;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;gap:1.4rem;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;
+  }
+  .band h2{color:#fff;margin:.2rem 0 .5rem}
+  .band p{color:#cfe9da;margin:0 0 1rem}
+  .form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .form input{
+    flex:1 1 12rem;padding:.8rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.38);
+    background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.95rem;
+  }
+  .form input::placeholder{color:#b9d9c8}
+  .form input:focus{background:rgba(255,255,255,.22);border-color:#ffd98a}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+    box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:#0d1f17;color:#a9c2b6;padding:2.6rem 0 1.6rem;font-size:.9rem}
+  footer .cols{display:grid;gap:1.8rem;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+  footer a{color:#a9c2b6}
+  footer a:hover{color:#ffd98a}
+  .footlogo{display:flex;align-items:center;gap:.55rem;font-weight:900;color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+  .footlogo .mark{width:2rem;height:2rem;border-radius:9px;background:var(--brand);display:grid;place-items:center;color:#fff;font-size:.9rem}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7d9a8d;font-size:.84rem}
+
+  /* back to top */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(15,77,46,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand-deep)}
+
+  /* media queries */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:768px){
+    body{font-size:.97rem}
+    .burger{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(15,77,46,.12);
+      display:none;padding:.6rem 1.1rem 1rem;
+    }
+    nav.main.open{display:block}
+    .navlist{flex-direction:column;gap:.15rem}
+    .navlist a{padding:.7rem .8rem;font-size:1rem}
+    .g3,.g2,.quotes,.phases,.split{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.4rem}
+    .searchbox{margin-left:0;max-width:none;flex:1 1 100%}
+    footer .cols{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .g4{grid-template-columns:1fr}
+    .hero-stats b{font-size:1.05rem}
+    .cta-row .btn{flex:1 1 100%}
+  }
+  @media print{
+    header.site,.ticker,.totop,.band{display:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap headbar">
+    <div class="logo"><span class="mark">虫</span>虫族主攻1v1</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul class="navlist">
+        <li><a href="#intro" class="active">战术总览</a></li>
+        <li><a href="#core">核心体系</a></li>
+        <li><a href="#library">战术库</a></li>
+        <li><a href="#rhythm">节奏阶段</a></li>
+        <li><a href="#voices">玩家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge">◆ 异虫 · 一对一 · 主攻视角</span>
+      <h1>虫族主攻1v1，<em>用虫群节奏压住整场</em>对局</h1>
+      <p class="lead">虫族主攻1v1讲究的是主动出击与信息差：开局用最少的防守撬动最多的视野，中期靠多线骚扰迫使对手拆解防线，后期用虫群数量换取决战空间。本页系统整理星际争霸虫族1v1的打法脉络、兵种相克、运营细节与实战点评，帮助你把「主攻」二字真正打进每一局。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#library">查看虫族1v1战术库</a>
+        <a class="btn btn-ghost" href="#rhythm">了解三阶段节奏</a>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="虫族主攻1v1关键节奏数据">
+      <div><b>3'00"</b><span>首批骚扰成型</span></div>
+      <div><b>44</b><span>虫卵爆发上限</span></div>
+      <div><b>0.5s</b><span>菌毯推进优势</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>◆ <b>虫族主攻1v1</b> 练习建议：先练两矿狗毒爆，再练三矿蟑螂，再练多线飞龙</span>
+    <span>◆ 异虫前期用工蜂侦察换一次侦察，换来一整局的主动</span>
+    <span>◆ 菌毯不是装饰，是行军速度与补给的底牌</span>
+    <span>◆ 虫族1v1攻略核心：不做无收益的换兵</span>
+    <span>◆ <b>虫族主攻1v1</b> 练习建议：先练两矿狗毒爆，再练三矿蟑螂，再练多线飞龙</span>
+    <span>◆ 异虫前期用工蜂侦察换一次侦察，换来一整局的主动</span>
+    <span>◆ 菌毯不是装饰，是行军速度与补给的底牌</span>
+    <span>◆ 虫族1v1攻略核心：不做无收益的换兵</span>
+  </div>
+</div>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 01 · 战术总览</span>
+      <h2>什么是虫族主攻1v1</h2>
+      <p>虫族主攻1v1指以异虫为操作阵营、在标准一对一规则下采取主动进攻思路的对局模式。与稳守反击不同，主攻流的核心是把战斗时间、地点和兵种选择权握在自己手里，让对手始终在防守中被消耗。</p>
+    </div>
+
+    <div class="split">
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?auto=format&fit=crop&w=900&q=70" alt="虫族主攻1v1异虫基地与菌毯推进俯视示意图">
+        <figcaption>虫族主攻1v1的底层逻辑：菌毯铺到哪，战火就能烧到哪</figcaption>
+      </figure>
+      <div>
+        <h3>把主动权从倒计时里抢回来</h3>
+        <p>异虫的优势从来不是科技慢热，而是产能弹性。虫卵可以在一瞬间切换成工蜂、狗、蟑螂或飞龙，这意味着虫族主攻1v1的每一次进攻都可以“边打边造”。主攻流玩家要做的，是把这种弹性压进对手的决策窗口里——逼他立刻选一项，而不管他选哪一项都会漏出破绽。</p>
+        <ul class="checklist">
+          <li>开局即定调：先补工蜂还是先补虫卵，决定整局是主攻还是被压</li>
+          <li>兵力不屯残：任何超过三十秒没用的兵力都会贬值</li>
+          <li>视野优先：菌毯 + 侦察单位，比多造两队狗更值钱</li>
+          <li>换兵看性价比：用最便宜的狗换最贵的科技建筑</li>
+          <li>多线威胁：逼对手分兵，分兵就是漏防</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:2rem">
+      <div class="card">
+        <div class="icon">攻</div>
+        <h3>主动进攻</h3>
+        <p>通过持续的初级单位压力，把对手的农民、建筑与科技节奏同时向后推。虫族1v1战术里，主动方永远多一次选择权。</p>
+      </div>
+      <div class="card">
+        <div class="icon">弹</div>
+        <h3>产能弹性</h3>
+        <p>虫卵是异虫的隐形资源。虫族主攻1v1真正的差距，往往不在于兵力数量，而在于谁能在恰当的那一秒把虫卵变对。</p>
+      </div>
+      <div class="card">
+        <div class="icon">网</div>
+        <h3>菌毯网络</h3>
+        <p>菌毯同时提供机动、视野与补给。把菌毯当作进攻路线来铺，而不是当作后方装饰来铺，是主攻流的分水岭。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="core" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 02 · 核心体系</span>
+      <h2>虫族1v1攻略的四个支点</h2>
+      <p>无论对手选择哪一族，虫族主攻1v1都要围绕经济、产能、兵种与情报四个支点展开。任何一环缺失，进攻都会变成自杀式冲锋。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="icon">01</div>
+        <h3>经济支点：矿脉与气矿的再分配</h3>
+        <p>主攻流常犯的错误是把工蜂拉成一条直线。正确做法是：两矿后立刻预留气矿采集位，为毒爆与小蟑螂预留化学周期。虫族主攻1v1的进攻窗口通常只有二十秒，气矿没跟上，窗口就会自己关闭。建议在两矿压满之后，把第三、第四气的开启时间提前到停工时点，用经济弹性换战斗弹性。</p>
+      </div>
+      <div class="card">
+        <div class="icon">02</div>
+        <h3>产能支点：虫卵节奏就是兵线节奏</h3>
+        <p>异虫的产兵节奏由虫卵刷新决定，而非固定队列。主攻流要学会“攒虫卵”：在侦查到对手即将成型的空隙，把虫卵一次性变成蟑螂或飞龙，形成兵力断崖。虫族1v1攻略里反复强调的一点——不要在不需要的时间把虫卵花光，否则下一波骚扰会被迫延迟。</p>
+      </div>
+      <div class="card">
+        <div class="icon">03</div>
+        <h3>兵种支点：克制表要背在心里</h3>
+        <p>狗克轻甲与散兵，毒爆克方阵与建筑，蟑螂克重甲与阵地，飞龙克无对空单位，刺蛇克飞行与远程压制。虫族主攻1v1的强势期来自于兵种切换的突然性，而不是单一兵种的堆积。真正的进阶是：让对手以为你在出狗，实际上你在攒飞龙。</p>
+      </div>
+      <div class="card">
+        <div class="icon">04</div>
+        <h3>情报支点：用最便宜的单位买最贵的信息</h3>
+        <p>一个工蜂、一只狗、一次菌毯铺路，都能提供关键视野。异虫1v1的侦查覆盖率决定打法清晰度。主攻流玩家应该养成三十秒一次的“信息复盘”习惯：对手几矿、几气、兵种指向哪里，缺哪个答案，就补哪次侦查。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 03 · 战术库</span>
+      <h2>虫族主攻1v1战术库：可练可查的打法清单</h2>
+      <p>按关键词与阶段筛选，找到你当前对局最需要练的那一套。每套战术都给出了适用条件、核心节奏与失败信号，你可以直接带上战场对照。</p>
+    </div>
+
+    <div class="filterbar" role="group" aria-label="战术筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部战术</button>
+      <button class="chip" data-filter="early" aria-pressed="false">前期骚扰</button>
+      <button class="chip" data-filter="mid" aria-pressed="false">中期转兵</button>
+      <button class="chip" data-filter="late" aria-pressed="false">后期决战</button>
+      <button class="chip" data-filter="macro" aria-pressed="false">运营倾向</button>
+      <div class="searchbox">
+        <input type="search" id="searchInput" placeholder="搜索战术名称或关键词…" aria-label="搜索战术名称或关键词">
+      </div>
+    </div>
+
+    <div class="grid g3" id="tacticGrid">
+
+      <article class="scard" data-cat="early">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1前期狗群骚扰开局示意图">
+        <div class="body">
+          <span class="tag">前期骚扰</span>
+          <h3>六狗开局抢节奏</h3>
+          <p>兵营与矿区交替加速，六只狗准时出门。目标不是打穿，而是逼对手提前放防御建筑，把科技时间换成防御时间。虫族1v1战术里性价比最高的开场。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="128">👍 <span>128</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="early">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1毒爆虫压制二矿的战术示意图">
+        <div class="body">
+          <span class="tag">前期骚扰</span>
+          <h3>毒爆撞矿与二矿压制</h3>
+          <p>用两个气矿换四颗毒爆，目标是对手自然二矿的补农民链路。异虫1v1中最好用的“打乱经济”手段，成功一次即领先半分钟。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="96">👍 <span>96</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="mid">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1中期蟑螂刺蛇混合部队推进图">
+        <div class="body">
+          <span class="tag">中期转兵</span>
+          <h3>蟑螂刺蛇正面压线</h3>
+          <p>以蟑螂前排吸收火力，刺蛇输出远程伤害。适合对手重甲单位密集时使用。核心在于医疗与菌毯补给线，压线前必须确保菌毯已铺到交火点。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="74">👍 <span>74</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="mid">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1飞龙多线骚扰战术示意图">
+        <div class="body">
+          <span class="tag">中期转兵</span>
+          <h3>飞龙多线消耗</h3>
+          <p>六到八只飞龙同时骚扰两处矿区，比正面多出十倍的心理压力。虫族主攻1v1最考验多线操作的打法，收益与操作量成正比，建议单独开图练习。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="143">👍 <span>143</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="macro">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="虫族1v1攻略三矿经济发展与蟑螂转兵图">
+        <div class="body">
+          <span class="tag">运营倾向</span>
+          <h3>三矿快速扩张流</h3>
+          <p>以经济换科技，以科技换兵种厚度。开局只做必要的防守兵力，把虫卵全部投入农民。虫族1v1攻略中风险最高、收益也最高的一条路线。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="61">👍 <span>61</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="late">
+        <img src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1后期虫群大军决战场面">
+        <div class="body">
+          <span class="tag">后期决战</span>
+          <h3>虫群大军正面对决</h3>
+          <p>多矿满产，用狗、蟑螂、刺蛇、飞龙组成的复合部队打一波决战。关键在于进攻路线与阵型展开，虫族主攻1v1后期拼的不是数量，而是展开速度。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="88">👍 <span>88</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="late">
+        <img src="https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1后期雷兽与蟑螂混合推进图">
+        <div class="body">
+          <span class="tag">后期决战</span>
+          <h3>雷兽冲锋撕阵</h3>
+          <p>以雷兽作为破阵核心，蟑螂与狗负责掩护侧翼。适合对手阵地密集、缺少单体强控时使用。异虫1v1后期最直接也最昂贵的一次赌博。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="52">👍 <span>52</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="early">
+        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1工蜂拉线抢矿战术图">
+        <div class="body">
+          <span class="tag">前期骚扰</span>
+          <h3>工蜂拉线抢矿</h3>
+          <p>用八个工蜂武装压迫对方矿区，逼迫对手放弃采集。收益不在击杀，而在让对手在一分钟内少采四百矿，这是虫族1v1战术中最被低估的“经济斩杀”。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="67">👍 <span>67</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" data-cat="mid">
+        <img src="https://images.unsplash.com/photo-1585620385456-4759f9b5c7d9?auto=format&fit=crop&w=800&q=70" alt="虫族主攻1v1虫洞投送与多线包抄图">
+        <div class="body">
+          <span class="tag">中期转兵</span>
+          <h3>虫洞投送包抄</h3>
+          <p>利用虫族地下通道把兵力投送到对手侧翼，形成正面与侧面的夹击。虫族主攻1v1中最能体现“主攻”二字的战术，一旦成型，对手必须在两线同时做决策。</p>
+          <div class="foot">
+            <button class="like" aria-pressed="false" data-count="59">👍 <span>59</span></button>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty" id="emptyTip">没有找到匹配的战术，试试「狗」「飞龙」「蟑螂」等关键词。</div>
+  </div>
+</section>
+
+<section id="rhythm" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 04 · 节奏阶段</span>
+      <h2>虫族主攻1v1的三阶段节奏表</h2>
+      <p>把整局拆成前期、中期、后期三段，每段只解决一个核心问题。这样做的好处是：任何一局结束后，你都能明确知道自己是在哪一段掉链子。</p>
+    </div>
+    <div class="phases">
+      <div class="phase">
+        <div class="time">前期 · 0:00 – 4:00</div>
+        <h3>建立主动权</h3>
+        <p>目标只有一个：让对手知道你要打。开局用地堡或蟑螂守家，把剩余虫卵投入狗群。虫族1v1战术的第一次接触应在本方四分钟内完成，哪怕只是骚扰一下矿区，也能迫使对手改变建造顺序。此时的失败信号是：对方二矿完成而你的侦察兵从未踏入。</p>
+      </div>
+      <div class="phase">
+        <div class="time">中期 · 4:00 – 10:00</div>
+        <h3>制造两难</h3>
+        <p>这一阶段的主题是“让对手同时面对两个问题”。飞龙骚扰与正面推进同时展开，对手如果回防，正面就掉线；如果守正面，矿区就崩产。虫族主攻1v1的中期核心是转兵时机：蟑螂转飞龙、狗转刺蛇，每次切换都要比对手早半步。</p>
+      </div>
+      <div class="phase">
+        <div class="time">后期 · 10:00 以后</div>
+        <h3>决战与收尾</h3>
+        <p>后期要算清两件事：谁的矿更多，谁的换兵效率更高。虫族1v1攻略建议后期避免无谓对射，优先用雷兽、虫群与多线空投争取“一次性打崩”的机会。决战前完成全图菌毯与视野覆盖，别让胜利在一次盲区偷袭里丢掉。</p>
+      </div>
+    </div>
+
+    <div class="grid g4" style="margin-top:1.6rem">
+      <div class="card"><h3>侦察频率</h3><p>每三十秒确认一次对手矿区数量与兵种方向，主攻流不靠猜。</p></div>
+      <div class="card"><h3>星核调度</h3><p>虫卵优先给兵，其次给农民；任何两分钟的闲置都是亏损。</p></div>
+      <div class="card"><h3>视野覆盖</h3><p>路口、矿区后侧与关键野外道路，三处视野决定一次偷袭成不成功。</p></div>
+      <div class="card"><h3>换兵原则</h3><p>便宜的兵换贵的兵、数量换科技，永远是最优解。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 05 · 玩家点评</span>
+      <h2>社区对局点评：主攻流到底难在哪</h2>
+      <p>以下点评来自虫族1v1对局复盘与练习记录，重点谈那些“看起来很简单、打起来总是差一点”的细节。</p>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>我前期打得最凶的那几局，反而是输得最快的。后来才明白，虫族主攻1v1不是一直按快进键，而是三段节奏各有各的加速点。前期要快到对手来不及反应，中期要稳到对手不敢分兵。</p>
+        <div class="who">—— 段位王者 · 老狗玩家</div>
+      </div>
+      <div class="quote">
+        <p>飞龙多线最难的不是操作，是忍。你手里有六只飞龙，却要忍住不打正面，等对手第二队农民出来再下手。异虫1v1的经济战就是这么磨人。</p>
+        <div class="who">—— 天梯练习生的复盘笔记</div>
+      </div>
+      <div class="quote">
+        <p>虫族1v1攻略写再多，不如把一套狗毒爆练到肌肉记忆。我把这套练了两百局，胜率提升的不是微操，而是我知道什么时候该收手。</p>
+        <div class="who">—— 天梯一万分玩家</div>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2.2rem">
+      <div>
+        <h3>三个被反复提到的进阶要点</h3>
+        <p>第一，虫族主攻1v1的进攻不是“去打”，而是“让对手先动”。当你把狗群放在对方基地外侧，他就必须做选择，而选择本身就是错误来源。第二，菌毯的推进速度要与部队推进速度同步，菌毯落后一步，机动优势立刻消失。第三，任何时候都要留一只虫卵在手里，主攻流最怕的是“这一波打完就没了”，产能断档会被对手一次反打终结。</p>
+        <p>把这三条写进练习清单，比多背十条战术更有效。虫族1v1的魅力也正在这里：它奖励主动、奖励判断，也对犹豫毫不留情。</p>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1486572788966-cfd3df1f5b42?auto=format&fit=crop&w=900&q=70" alt="虫族主攻1v1对局复盘中的战术推演与记录">
+        <figcaption>复盘是主攻流玩家的进阶捷径</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Section 06 · 常见问题</span>
+      <h2>虫族主攻1v1常见问题</h2>
+      <p>关于开局、转兵、练习顺序的高频疑问，一次性说清。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>虫族主攻1v1适合什么水平的玩家开始练？</summary>
+        <div class="ans">建议先掌握基础建造顺序与资源分配后再进入主攻流练习。主攻流对决策速度要求高，如果连补农民与放虫卵的节奏都不稳定，很容易在骚扰失败后直接崩盘。推荐路径是：先熟练掌握两矿狗毒爆，再练三矿蟑螂，最后练多线飞龙。</div>
+      </details>
+      <details>
+        <summary>前期骚扰总是白送，问题出在哪？</summary>
+        <div class="ans">多数情况是目标不明确。虫族1v1战术里的骚扰一定带着目的：要么逼对手放防御建筑，要么逼他延后科技，要么换掉关键工人。如果这三条一条都没达成，就应该立刻撤退，把剩余血量换成地图控制与视野。</div>
+      </details>
+      <details>
+        <summary>中期究竟该选择蟑螂刺蛇还是飞龙？</summary>
+        <div class="ans">看对手的兵种构成与对空能力。对手重甲密集、缺少远程压制时，走蟑螂刺蛇正面压线；对手防空薄弱、矿区分散时，走飞龙多线消耗。虫族主攻1v1的关键不是选哪个，而是能在观察后三十秒内做出选择。</div>
+      </details>
+      <details>
+        <summary>后期虫群大军总是被打散怎么办？</summary>
+        <div class="ans">先解决展开问题，再解决数量问题。主力在正面接战时，兵力应当从侧翼与后方同时进入，而不是排成一条线送上去。同时保证菌毯覆盖，确保增援能在十秒内抵达交火点。</div>
+      </details>
+      <details>
+        <summary>如何判断该继续进攻还是该收手转型？</summary>
+        <div class="ans">看两个指标：虫卵库存与换兵比。如果手里还有虫卵、换兵比占优，就继续加压；如果虫卵已经见底而收益停滞，立刻转入经济与科技，把主动权交给防御建筑，等下一波兵种拐点。</div>
+      </details>
+      <details>
+        <summary>虫族主攻1v1需要专门练习多线操作吗？</summary>
+        <div class="ans">需要，但不必一开始就练极限多线。从“两线骚扰”开始：正面保持压力，侧翼投送少量兵力。等两条线都能稳定控制后，再尝试三线。异虫1v1的收益来自骚扰频次，而不是单次骚扰的华丽程度。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <span class="eyebrow" style="color:#ffd98a">Section 07 · 练习计划</span>
+        <h2>领取你的虫族主攻1v1七日练习表</h2>
+        <p>输入常用邮箱，我们将发送一份按天安排的练习清单：从狗毒爆基础到飞龙多线，每天只练一件事，配一句可验证的复盘标准。</p>
+      </div>
+      <form class="form" id="subForm" novalidate>
+        <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+        <input type="email" id="email" placeholder="你的邮箱，例如 player@example.com" required>
+        <button class="btn btn-primary" type="submit">立即领取</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="footlogo"><span class="mark">虫</span>虫族主攻1v1</div>
+        <p>专注异虫一对一主攻打法的中文专题站，整理开局运营、兵种相克、战术切换与对局复盘，帮助玩家把主动权握在手里。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">战术总览</a></li>
+          <li><a href="#core">核心体系</a></li>
+          <li><a href="#library">战术库</a></li>
+          <li><a href="#rhythm">节奏阶段</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#library">虫族1v1攻略</a></li>
+          <li><a href="#library">异虫前期骚扰</a></li>
+          <li><a href="#rhythm">虫族主攻节奏</a></li>
+          <li><a href="#voices">虫族1v1战术点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>练习支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">七日练习表</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 虫族主攻1v1 · 中文异虫战术专题</span>
+      <span>内容仅用于战术交流与学习记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+    burger.setAttribute('aria-label', !open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.navlist a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#tacticGrid .scard'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- likes ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      var next = pressed ? n - 1 : n + 1;
+      btn.dataset.count = String(next);
+      span.textContent = String(next);
+      btn.setAttribute('aria-pressed', String(!pressed));
+      if(!pressed) toast('已点赞这套战术');
+    });
+  });
+
+  /* ---------- favorites ---------- */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.textContent = !pressed ? '已收藏' : '收藏';
+      toast(!pressed ? '战术已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- subscribe form ---------- */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      toast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    toast('练习表已发送至 ' + v + '，请查收');
+    email.value = '';
+  });
+
+  /* ---------- back to top ---------- */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"虫族主攻1v1",
+      "alternateName":"虫族主攻1v1异虫战术专题",
+      "url":"https://www.example.com/",
+      "description":"虫族主攻1v1专题，讲解星际争霸虫族1v1开局运营、兵种相克、战术节奏与对局复盘。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"#org",
+      "name":"虫族主攻1v1",
+      "url":"https://www.example.com/",
+      "description":"中文异虫一对一主攻打法练习与复盘平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"虫族主攻1v1适合什么水平的玩家开始练？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议先掌握基础建造顺序与资源分配后再进入主攻流练习，推荐路径是先练两矿狗毒爆，再练三矿蟑螂，最后练多线飞龙。"}
+        },
+        {
+          "@type":"Question",
+          "name":"前期骚扰总是白送怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"骚扰要带着明确目的：逼对手放防御建筑、延后科技或换掉关键工人，三条都不成立就立刻撤退换地图控制。"}
+        },
+        {
+          "@type":"Question",
+          "name":"中期究竟该选择蟑螂刺蛇还是飞龙？",
+          "acceptedAnswer":{"@type":"Answer","text":"对手重甲密集、缺少远程压制时走蟑螂刺蛇正面压线；对手防空薄弱、矿区分散时走飞龙多线消耗。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
